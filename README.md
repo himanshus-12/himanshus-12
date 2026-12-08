@@ -174,7 +174,7 @@ Technologies and domains I want to explore, understand and build with.
 
 <div align="center">
 
-[![Himanshu's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=himanshus-12&bg_color=0d1117&color=8b5cf6&line=6366f1&point=ffffff&area=true&hide_border=true)](https://github.com/YOUR_USERNAME)
+[![Himanshu's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=himanshus-12&bg_color=0d1117&color=8b5cf6&line=6366f1&point=ffffff&area=true&hide_border=true)](https://github.com/himanshus-12)
 
 </div>
 
