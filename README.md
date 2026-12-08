@@ -12,7 +12,7 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshus-12)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/himanshu-sharma-a8a787414/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/himanshu_brd/)
 
@@ -158,13 +158,13 @@ Technologies and domains I want to explore, understand and build with.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=himanshus-12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshus-12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6" />
+<img width="70%" src="https://streak-stats.demolab.com?user=himanshus-12&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6" />
 
 </div>
 
@@ -174,7 +174,7 @@ Technologies and domains I want to explore, understand and build with.
 
 <div align="center">
 
-[![Himanshu's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=8b5cf6&line=6366f1&point=ffffff&area=true&hide_border=true)](https://github.com/YOUR_USERNAME)
+[![Himanshu's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=himanshus-12&bg_color=0d1117&color=8b5cf6&line=6366f1&point=ffffff&area=true&hide_border=true)](https://github.com/YOUR_USERNAME)
 
 </div>
 
